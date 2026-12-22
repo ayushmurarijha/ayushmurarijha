@@ -15,10 +15,7 @@
 
   <p><em>Crafting data-driven solutions & scalable software experiences.</em></p>
 
-  <!-- Social Badges -->
-  <a href="https://www.linkedin.com/in/ayushmurarijha/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  
   <!-- Social Badges -->
   <a href="https://www.linkedin.com/in/ayushmurarijha/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
