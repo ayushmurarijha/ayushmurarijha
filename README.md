@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/ayushmurarijha/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ayushmurarijha@gmail.com&su=Hello%20Ayush%20Murari%20Jha&body=Hi%20Ayush%20Murari%20Jha%2C%0A%0A">
+  <a href="mailto:ayushmurarijha@gmail.com?subject=Hello%20Ayush%20Murari%20Jha&body=Hi%20Ayush%20Murari%20Jha%2C%0A%0A">
     <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ayush Murari Jha" />
   </a>
 </div>
